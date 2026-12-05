@@ -129,3 +129,7 @@ footer { padding: 20px 16px; text-align: center; color: var(--muted); }
   .main-nav { gap: 8px 14px; }
   p, li { font-size: .98rem; }
 }
+.alternate-theme {
+  background-color: lightblue !important;
+  color: darkblue !important;
+}
