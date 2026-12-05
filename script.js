@@ -13,7 +13,10 @@ document.addEventListener("DOMContentLoaded", function () {
 
   if (themeButton) {
     themeButton.addEventListener("click", function () {
-      document.body.classList.toggle("alternate-theme");
+      document.body.style.backgroundColor =
+        document.body.style.backgroundColor === "lightblue"
+          ? "white"
+          : "lightblue";
     });
   }
 
