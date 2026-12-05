@@ -17,3 +17,4 @@ themeButton.addEventListener("click", function () {
     themeButton.textContent = "تغيير لون الصفحة";
   }
 });
+const themeButton = document.getElementById("themeButton");
