@@ -15,6 +15,4 @@ themeButton.addEventListener("click", function () {
     themeButton.textContent = "إرجاع اللون الأصلي";
   } else {
     themeButton.textContent = "تغيير لون الصفحة";
-  }
 });
-const themeButton = document.getElementById("themeButton");
