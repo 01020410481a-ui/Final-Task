@@ -1,4 +1,4 @@
-/* تنسيقات صفحة بحث التخزين السحابي */
+٨/* تنسيقات صفحة بحث التخزين السحابي */
 :root {
   --primary: #07549b;
   --primary-dark: #073b78;
@@ -128,6 +128,10 @@ footer { padding: 20px 16px; text-align: center; color: var(--muted); }
   .content-card { padding: 17px; }
   .main-nav { gap: 8px 14px; }
   p, li { font-size: .98rem; }
+}
+.alternate-theme {
+  background-color: lightblue !important;
+  color: darkblue !important;
 }
 .alternate-theme {
   background-color: lightblue !important;
